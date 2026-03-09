@@ -1,0 +1,10 @@
+{
+  "name": "blogforge",
+  "version": "1.0.0",
+  "description": "BlogForge – Full-stack blog platform (Express + MongoDB + Vanilla JS)",
+  "scripts": {
+    "install:server": "cd server && npm install",
+    "dev:server": "cd server && npm run dev",
+    "start:server": "cd server && npm start"
+  }
+}
